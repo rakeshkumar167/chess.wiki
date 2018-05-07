@@ -7,4 +7,7 @@ To setup project
 4. run **Game.java** 
 
 Sample run
+
+***
+
 ![](https://github.com/rakeshkumar167/chess/blob/master/Chess.png?raw=true)
